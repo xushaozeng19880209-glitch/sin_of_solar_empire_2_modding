@@ -1,0 +1,29 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_remnants",
+    "field_coord": [7,12],
+    "research_time": 540.0,
+    "price":
+    {
+        "credits": 650.0,
+        "metal": 700.0,
+        "crystal": 0.0
+    },
+     "bonus_unit_limits":
+    {
+        "global": [{
+            "tag": "super_capital_ship",
+            "unit_limit": 2
+        }]
+    },
+    "prerequisites": [
+        ["dlc2_vasari_unlock_rebel_super_capital_ship"]
+    ],
+    "name": "dlc2_vasari_unlock_rebel_super_capital_ship_1_research_subject_name",
+    "name_uppercase": "dlc2_vasari_unlock_rebel_super_capital_ship_1_research_subject_name_uppercase",
+    "description": "dlc2_vasari_unlock_rebel_super_capital_ship_1_research_subject_description",
+    "hud_icon": "vasari_rebel_super_capital_1_hud_icon",
+    "tooltip_picture": "vasari_rebel_super_capital_1_tooltip_picture"
+}

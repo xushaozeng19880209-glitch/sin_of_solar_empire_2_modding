@@ -1,0 +1,11 @@
+{
+    "ids": [
+        "trader_unlock_command_cruiser",
+        "dlc2_trader_unlock_loyalist_super_capital_ship_1",
+        "dlc2_trader_unlock_rebel_super_capital_ship_1",
+        "dlc2_advent_unlock_loyalist_super_capital_ship_1",
+        "dlc2_advent_unlock_rebel_super_capital_ship_1",
+        "dlc2_vasari_unlock_loyalist_super_capital_ship_1",
+        "dlc2_vasari_unlock_rebel_super_capital_ship_1"
+    ]
+}

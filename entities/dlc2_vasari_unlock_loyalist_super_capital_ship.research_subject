@@ -1,0 +1,19 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_remnants",
+    "field_coord": [5,12],
+    "research_time": 420,
+    "price":
+    {
+        "metal": 490.0,
+        "crystal": 510.0,
+        "credits": 0.0
+    },
+    "name": "dlc2_vasari_unlock_loyalist_super_capital_ship_research_subject_name",
+    "name_uppercase": "dlc2_vasari_unlock_loyalist_super_capital_ship_research_subject_name_uppercase",
+    "description": "dlc2_vasari_unlock_loyalist_super_capital_ship_research_subject_description",
+    "hud_icon": "vasari_loyalist_super_capital_hud_icon",
+    "tooltip_picture": "vasari_loyalist_super_capital_tooltip_picture"
+}

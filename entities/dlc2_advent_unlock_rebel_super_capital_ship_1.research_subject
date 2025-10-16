@@ -1,0 +1,29 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_ascension",
+    "field_coord": [7, 12],
+    "research_time": 540.0,
+    "price":
+    {
+        "credits": 1125.0,
+        "metal": 425.0,
+        "crystal": 925.0
+    },
+     "bonus_unit_limits":
+    {
+        "global": [{
+            "tag": "super_capital_ship",
+            "unit_limit": 2
+        }]
+    },
+    "prerequisites": [
+        ["dlc2_advent_unlock_rebel_super_capital_ship"]
+    ],
+    "name": "dlc2_advent_unlock_rebel_super_capital_ship_1_research_subject_name",
+    "name_uppercase": "dlc2_advent_unlock_rebel_super_capital_ship_1_research_subject_name_uppercase",
+    "description": "dlc2_advent_unlock_rebel_super_capital_ship_1_research_subject_description",
+    "hud_icon": "advent_rebel_super_capital_1_hud_icon",
+    "tooltip_picture": "advent_rebel_super_capital_1_tooltip_picture"
+}
